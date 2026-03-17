@@ -2,7 +2,7 @@ var options = JSON.parse(localStorage.getItem('options'));
 var refresh_timeout;
 
 Pebble.addEventListener('showConfiguration', function() {
-  var url = 'https://rawgit.com/ghys/pebble-kodi-launch/master/config/config.html';
+  var url = 'https://clach04.github.io/pebble-kodi-launch/config/index.html';
   console.log('Showing configuration page: ' + url);
 
   Pebble.openURL(url);
